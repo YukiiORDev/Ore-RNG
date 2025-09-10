@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>OreRNG by Yukii</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/break_infinity.js" defer></script>
+  <script src="game.js" defer></script>
+</head>
+<body>
+  <h1>ORERng</h1><br><h3>By Yukii</h3>
+
+  <div id="tabs" style="text-align:center;">
+    <button onclick="openTab('game')" class="active">Game</button>
+    <button onclick="openTab('inventory')">Inventory</button>
+    <button onclick="openTab('shop')">Shop</button>
+    <button onclick="openTab('merchant')">Merchant</button>
+  </div>
+
+  <!-- GAME TAB -->
+  <div id="game" class="tab-content" style="display:block;">
+    <div style="text-align:center;">
+      <button onclick="mine()">Mine Ore</button>
+      <button onclick="sellAll()">Sell All</button>
+      <button onclick="resetGame()">Reset Save</button>
+    </div>
+    <h2>💰 Money: $<span id="money">0</span></h2>
+
+    <!-- Prestige panel (compact) -->
+    <div style="margin:12px 0; text-align:center;">
+      <div class="stat">🏅 Prestige: <span id="prestigeLabel">None</span></div>
+      <div class="stat">🪙 Sell Boost: <span id="sellBoostLabel">x1.00</span></div>
+      <div class="stat">🍀 Luck: <span id="luckLabel">0%</span></div>
+    </div>
+    <div id="prestigeBox" style="text-align:center; margin-bottom:8px;"></div>
+
+    <h3>🔮 Shards Owned:</h3>
+    <div id="playerShards"></div>
+  </div>
+  
+  <!-- Version TAB -->
+  <h4 class="watermark">version beta-1.0</h4>
+  <!-- INVENTORY TAB -->
+  <div id="inventory" class="tab-content">
+    <h3>Inventory</h3>
+    <div id="inventoryList"></div>
+  </div>
+
+  <!-- SHOP TAB -->
+  <div id="shop" class="tab-content">
+    <h3>Mutation Shop</h3>
+    <p>⏳ Refresh in: <span id="shopTimer">0s</span></p>
+    <div id="shopContent"><p>Refreshing stock...</p></div>
+  </div>
+
+  <!-- MERCHANT TAB -->
+  <div id="merchant" class="tab-content">
+    <h3>Merchant</h3>
+    <p>You have <strong><span id="merchantCoins">0</span></strong> 🪙 Merchant Coins</p>
+    <button onclick="buyMerchantCoin()">Buy Merchant Coin ($5,000,000)</button>
+    <p>⏳ Merchant refresh in: <span id="merchantTimer">0s</span></p>
+    <ul id="merchantStock"></ul>
+  </div>
+
+  <!-- Modal -->
+  <div id="mutationModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <h3>Choose a Mutation</h3>
+      <div id="mutationOptions"></div>
+    </div>
+  </div>
+</body>
+</html>

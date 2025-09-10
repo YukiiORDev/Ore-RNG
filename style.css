@@ -1,0 +1,69 @@
+body {
+      background: #111;
+      color: #fff;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 20px;
+    }
+    button {
+      padding: 6px 14px;
+      margin: 3px;
+      border: none;
+      border-radius: 6px;
+      background: #4caf50;
+      color: white;
+      font-size: 14px;
+      cursor: pointer;
+    }
+    button:hover { background: #45a049; }
+    #tabs button {
+      background: #333;
+      margin: 5px;
+    }
+    #tabs button.active { background: #4caf50; }
+    .tab-content { display: none; margin-top: 20px; text-align: left; }
+    .mutated { font-weight: bold; }
+    .favorite { color: gold; }
+    /* Modal */
+    .modal {
+      display: none; position: fixed; z-index: 1000;
+      left: 0; top: 0; width: 100%; height: 100%;
+      background: rgba(0,0,0,0.7);
+    }
+    .modal-content {
+      background: #222;
+      margin: 6% auto;
+      padding: 20px;
+      border-radius: 10px;
+      width: 420px;
+      color: white;
+      position: relative;
+    }
+    .close {
+      position: absolute;
+      right: 14px;
+      top: 8px;
+      font-size: 20px;
+      cursor: pointer;
+    }
+    .close:hover { color: red; }
+    h4 { margin: 10px 0 5px; }
+
+    /* Small stat tags */
+    .stat { display:inline-block; background:#222; padding:4px 8px; border-radius:8px; margin:0 6px 6px 0; }
+
+    /* Watermark version */
+    .watermark {
+  position: fixed;       /* always stays in place */
+  top: 5px;              /* distance from the top */
+  left: 10px;            /* distance from the left */
+  font-size: 14px;       /* adjust size */
+  font-weight: bold;
+  color: rgba(255, 255, 255, 0.2);  /* faint, watermark look */
+  pointer-events: none;  /* clicks pass through */
+  user-select: none;     /* can’t highlight it */
+}
+    /* simple list styles for shops */
+    #shopContent p, #merchantStock li { margin:6px 0; }
+    #merchantStock { list-style:none; padding-left:0; }
+
