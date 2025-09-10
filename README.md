@@ -21,7 +21,7 @@ OreRNG is a browser-based incremental game where you mine ores, sell them, and u
 ## Developers
 Yukii
 
-Dependencies:
+## Dependencies:
 - [break_infinity.js](https://github.com/Patashu/break_infinity.js)
 
 ## License
